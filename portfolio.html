@@ -2437,4 +2437,23 @@ div.pro-gallery .gallery-item-container:hover .gallery-item-hover .hover-info-el
 
 
 <script defer src="assets/site.js"></script>
+<style id="fix-movil">
+/* Solo pantallas estrechas: los 4 párrafos se ajustan para no salirse por la derecha */
+@media (max-width: 1000px) {
+  #comp-kmlvsz64, #comp-mx7h68eq, #comp-mx7hhf94, #comp-mx7i88y51 {
+    width: 240px !important;
+  }
+}
+</style>
+<style id="fix-galeria-movil">
+/* Solo pantallas táctiles (móvil/tablet): la galería no se sale por la izquierda. En PC no se aplica */
+@media (max-width: 1000px) and (hover: none) and (pointer: coarse) {
+  #comp-kmlvsz6b, #comp-mx7h68ei, #comp-mx7hhf8w, #comp-mx7i88xm {
+    left: 0 !important;
+    margin-left: 8px !important;
+    transform: scale(0.94);
+    transform-origin: left top;
+  }
+}
+</style>
 </body></html>
